@@ -65,7 +65,7 @@ void display(){
     }
     else{
     ptr = head ;
-    while(ptr -> next != NULL){
+    while(ptr != NULL){
         printf("%d\n",ptr -> data);
         ptr = ptr -> next ;
     }

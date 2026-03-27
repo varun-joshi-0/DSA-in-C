@@ -40,3 +40,18 @@ void create(){
         temp -> next = head ;
     }
 }
+void display(){
+    struct node *ptr ;
+    if(head == NULL){
+        printf("Empty List");
+    }
+    else{
+        ptr = head ;
+        while (ptr -> next != head){
+            printf("%d",ptr->data);
+            ptr = ptr -> next ;
+        }
+        printf("%d",ptr-> data);
+    }
+}
+
