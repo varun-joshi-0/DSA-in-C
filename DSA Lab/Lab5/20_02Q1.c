@@ -55,3 +55,27 @@ void display(){
     }
 }
 
+void insbeg(){
+    struct node *ptr , *temp ;
+
+    temp = (struct node *)malloc(sizeof(struct node));
+
+    printf("Enter Value: ");
+    scanf("%d",&temp->data);
+
+    if(head == NULL){
+        head = temp;
+        temp->next = head;
+    }
+    else{
+        ptr = head;
+
+        while(ptr->next != head){
+            ptr = ptr->next;
+        }
+
+        temp->next = head;
+        ptr->next = temp;
+        head = temp;
+    }
+}

@@ -77,7 +77,7 @@ void insbeg(){
     temp = (struct node *)malloc(sizeof(struct node));
     printf("Enter Value: ");
     scanf("%d",&temp->data);
-    head = ptr ;
+    ptr = head ;
     temp -> next = ptr ;
     head = temp ;
 }
@@ -223,9 +223,7 @@ else{
 
 void reverse()
 {
-    struct node *prev = NULL;
-    struct node *current = head;
-    struct node *nextnode = NULL;
+    struct node *prev = NULL ,*current = head ,*nextnode = NULL;
 
     while(current != NULL)
     {
